@@ -1,0 +1,14 @@
+# 빌드 산출물
+/build/
+/build*/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
